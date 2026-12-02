@@ -1,0 +1,29 @@
+# Illustrative Schematic Locations for Chikkodi-Sadalga Flood Simulation Prototype
+# NOTE: These coordinates, elevations, capacities, and names are SIMULATED/ILLUSTRATIVE for educational use only.
+# They do NOT represent official verified survey coordinates or live emergency shelter registries.
+# Format: id,type,name,x,y,elevation_m,param1,param2,region_note
+L01,RESIDENTIAL,Sadalga Riverside Sector (Simulated),125,275,3.6,3200,,Low-lying simulated settlement near Dudhganga bank
+L02,RESIDENTIAL,Borgaon Lowland Cluster (Simulated),225,365,3.9,2400,,Low-lying simulated settlement in valley basin
+L03,RESIDENTIAL,Karadaga Floodplain Zone (Simulated),440,330,4.1,1950,,Low-lying simulated floodplain cluster
+L04,RESIDENTIAL,Malikwad Riverbank Hamlet (Simulated),625,365,4.3,1600,,Low-lying simulated settlement near confluence
+L05,RESIDENTIAL,Examba South Settlement (Simulated),485,465,5.2,2800,,Moderate-elevation simulated residential zone
+L06,RESIDENTIAL,Manjari East Cluster (Simulated),825,315,5.6,2100,,Moderate-elevation simulated east zone
+L07,RESIDENTIAL,Chikkodi Old Town Ward (Simulated),805,545,8.8,4500,,Higher-elevation simulated urban ward
+S01,SHELTER,Sadalga High-Ground Camp (Simulated),145,75,8.4,450,120,Simulated elevated northern shelter
+S02,SHELTER,Chikkodi Polytechnic Shelter (Simulated),910,475,9.6,600,180,Simulated high-capacity regional shelter
+S03,SHELTER,Nipani-Road Upland Shelter (Simulated),510,70,10.2,500,95,Simulated upland relief center
+S04,SHELTER,Examba School Relief Center (Simulated),475,565,6.0,300,85,Simulated mid-elevation school shelter
+H01,HOSPITAL,Sadalga Community Health Unit (Simulated),265,155,7.6,45,First Aid | Trauma | Ambulance,Simulated northern medical point
+H02,HOSPITAL,Chikkodi Sub-District Hospital (Simulated),770,445,9.2,120,ICU | Trauma | Emergency Dispatch,Simulated primary hospital point
+H03,HOSPITAL,Examba Primary Emergency Post (Simulated),645,550,7.2,30,Triage | Rescue Dispatch,Simulated southern emergency post
+J01,JUNCTION,West Ridge Crossing (Simulated),85,175,6.4,,,Simulated elevated western junction
+J02,JUNCTION,Sadalga North Approach (Simulated),350,95,7.8,,,Simulated northern highway node
+J03,JUNCTION,Dudhganga Bridge North (Simulated),405,185,5.4,,,Simulated northern bridgehead
+J04,JUNCTION,Central Causeway Junction (Simulated),335,285,4.2,,,Simulated low-lying central junction
+J05,JUNCTION,Borgaon Bypass Junction (Simulated),135,470,6.0,,,Simulated southern bypass node
+J06,JUNCTION,Mid-Valley Ridge Point (Simulated),580,185,7.5,,,Simulated north-central ridge node
+J07,JUNCTION,Malikwad Bridge North (Simulated),705,235,5.8,,,Simulated east-central bridgehead
+J08,JUNCTION,Vedganga Crossing South (Simulated),320,485,5.5,,,Simulated southern bridgehead
+J09,JUNCTION,Chikkodi West Gate (Simulated),635,445,7.8,,,Simulated Chikkodi approach node
+J10,JUNCTION,East Upland Junction (Simulated),905,205,8.5,,,Simulated eastern elevated junction
+J11,JUNCTION,Highway-44 High Corridor (Simulated),720,90,9.8,,,Simulated upland trunk corridor node

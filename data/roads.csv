@@ -1,0 +1,45 @@
+# Illustrative Schematic Road & Bridge Network for Chikkodi-Sadalga Simulation Prototype
+# NOTE: Road lengths, elevations, and thresholds are SIMULATED for educational demonstration only.
+# Format: id,name,start_id,end_id,distance_km,speed_kmh,elevation_m,flood_threshold_m,is_bridge,river_name,bridge_safety_level_m
+R01,Sadalga Riverside Link,L01,L02,2.4,40,3.7,0.45,false,,
+R02,West Bank Escape Road,L01,J05,3.6,45,5.7,0.60,false,,
+B01,Sadalga West Bridge,L01,J01,1.8,50,4.8,0.55,true,Dudhganga Channel (Sim),5.5
+R03,Sadalga Causeway East,L01,J04,2.9,40,3.9,0.45,false,,
+R04,Ridge to Relief Camp Rd,J01,S01,2.1,50,6.8,0.60,false,,
+R05,Sadalga Clinic Connector,S01,H01,2.3,55,7.6,0.65,false,,
+R06,West Ridge Clinic Rd,J01,H01,2.6,45,6.5,0.60,false,,
+R07,North Sadalga Highway,H01,J02,1.9,60,7.5,0.65,false,,
+R08,Upland Camp Feeder,S01,J02,3.1,55,8.0,0.70,false,,
+R09,Nipani Upland Corridor,J02,S03,3.2,60,8.5,0.70,false,,
+R10,Bridge North Approach,J02,J03,2.0,50,5.6,0.55,false,,
+B02,Dudhganga Main Bridge,J03,J04,1.6,50,5.0,0.50,true,Dudhganga Channel (Sim),5.6
+R11,Borgaon Central Link,L02,J04,2.1,40,4.0,0.45,false,,
+R12,Borgaon Bypass Road,L02,J05,2.5,45,4.6,0.50,false,,
+B03,Vedganga West Bridge,L02,J08,2.8,50,4.9,0.50,true,Vedganga Channel (Sim),5.5
+R13,Karadaga Valley Road,J04,L03,1.8,40,4.1,0.45,false,,
+B04,Karadaga North Bridge,L03,J06,2.7,50,5.3,0.55,true,Dudhganga Channel (Sim),6.0
+R14,Karadaga-Malikwad Rd,L03,L04,3.0,45,4.3,0.50,false,,
+R15,Floodplain South Link,L03,L05,2.9,40,4.5,0.50,false,,
+R16,South Bank Bypass,J05,J08,3.4,55,5.7,0.60,false,,
+R17,Examba West Road,J08,L05,2.4,50,5.3,0.55,false,,
+R18,Examba School Lane,J08,S04,2.2,45,5.6,0.55,false,,
+R19,Examba Relief Access,L05,S04,1.5,45,5.5,0.55,false,,
+R20,Examba East Connector,L05,J09,2.6,55,6.0,0.60,false,,
+R21,Examba Emergency Link,L05,H03,2.3,50,5.9,0.60,false,,
+R22,School-Hospital Bypass,S04,H03,3.0,50,6.3,0.60,false,,
+R23,Malikwad South Road,L04,J09,1.9,45,5.2,0.55,false,,
+B05,Malikwad River Bridge,L04,J07,2.2,50,5.4,0.55,true,Krishna Tributary (Sim),6.1
+R24,Ridge-North Collector,J03,J06,3.5,60,6.6,0.65,false,,
+R25,Upland Spine West,S03,J06,2.8,60,8.2,0.70,false,,
+R26,Highway-44 West Link,S03,J11,4.2,65,9.0,0.75,false,,
+R27,Highway-44 Mid Spur,J06,J11,3.1,60,8.3,0.70,false,,
+R28,Mid-Valley East Link,J06,J07,2.0,55,6.4,0.60,false,,
+R29,Highway-44 East Link,J11,J10,3.8,65,8.8,0.75,false,,
+R30,Manjari North Road,J07,L06,2.7,50,5.7,0.55,false,,
+B06,Manjari East Bridge,L06,J10,2.3,55,6.1,0.60,true,Krishna Tributary (Sim),6.8
+R31,Chikkodi East Arterial,J10,S02,4.1,60,8.4,0.70,false,,
+R32,Chikkodi Hospital Road,J09,H02,2.1,55,8.1,0.70,false,,
+R33,Chikkodi Emergency Link,H03,H02,2.2,55,7.6,0.65,false,,
+R34,Chikkodi Town Boulevard,H02,L07,1.6,50,8.6,0.70,false,,
+R35,Polytechnic Shelter Rd,L07,S02,2.0,55,8.9,0.75,false,,
+R36,Chikkodi Outer Ring,H02,S02,2.7,60,8.8,0.75,false,,
